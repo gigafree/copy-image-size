@@ -22,7 +22,6 @@ A browser extension that copies the original dimensions (width × height) of a r
 
 #### Firefox
 
-<!-- AMOで公開されたら、下の行をアドオンページへのリンクに置き換えてください -->
 Firefox Add-ons (addons.mozilla.org) からインストールしてください。Firefox 140 以降に対応しています(デスクトップ版のみ)。
 
 #### Chrome

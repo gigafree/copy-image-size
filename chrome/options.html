@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>画像サイズをコピー - 設定</title>
+<style>
+  :root { color-scheme: light dark; --accent: #1a73e8; }
+  body { font: 14px/1.6 system-ui, sans-serif; margin: 0; padding: 20px 24px; min-width: 420px; max-width: 560px; }
+  h1 { font-size: 16px; margin: 0 0 12px; }
+  fieldset { border: 1px solid #8884; border-radius: 8px; padding: 8px 14px 12px; margin: 0 0 14px; }
+  legend { padding: 0 6px; font-weight: 600; }
+  label.opt { display: flex; align-items: center; gap: 8px; padding: 4px 0; cursor: pointer; }
+  code { font-family: ui-monospace, Consolas, monospace; background: #8882; padding: 1px 5px; border-radius: 4px; }
+  #custom { width: 100%; box-sizing: border-box; margin-top: 4px; padding: 6px 8px; font: 13px ui-monospace, Consolas, monospace; border: 1px solid #8886; border-radius: 6px; }
+  #custom:disabled { opacity: .5; }
+  .hint { color: #888; font-size: 12px; margin: 6px 0 0; }
+  .preview { padding: 10px 12px; border-radius: 8px; background: #8881; }
+  .preview code { font-size: 14px; }
+  #status { color: var(--accent); font-size: 13px; min-height: 1.6em; margin-top: 8px; }
+</style>
+</head>
+<body>
+  <h1>コピーする書式</h1>
+  <fieldset id="presets">
+    <legend>書式を選ぶ</legend>
+  </fieldset>
+  <fieldset>
+    <legend><label class="opt"><input type="radio" name="fmt" value="custom" id="customRadio">自分で書式を入力</label></legend>
+    <input id="custom" type="text" spellcheck="false" placeholder="例: {width}px × {height}px">
+    <p class="hint"><code>{width}</code> が幅、<code>{height}</code> が高さに置き換わります。<code>\n</code> は改行、<code>\t</code> はタブになります。</p>
+  </fieldset>
+  <div class="preview">プレビュー(1200×800の画像の場合): <code id="preview"></code></div>
+  <div id="status"></div>
+  <script src="format.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

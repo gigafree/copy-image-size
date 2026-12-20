@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "画像サイズをコピー",
+  "version": "1.1.0",
+  "description": "右クリックした画像の元サイズ(幅x高さ)をクリップボードにコピーします。",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "contextMenus",
+    "activeTab",
+    "scripting",
+    "offscreen",
+    "clipboardWrite",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "クリックで書式の設定 / 画像を右クリックしてコピー"
+  },
+  "icons": {
+    "128": "icon128.png"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  }
+}

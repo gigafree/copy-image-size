@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "画像サイズをコピー",
+  "version": "1.1.1",
+  "description": "右クリックした画像の元サイズ(幅x高さ)をクリップボードにコピーします。",
+  "permissions": [
+    "menus",
+    "activeTab",
+    "scripting",
+    "clipboardWrite",
+    "storage"
+  ],
+  "background": {
+    "scripts": [
+      "format.js",
+      "background.js"
+    ]
+  },
+  "action": {
+    "default_title": "クリックで書式の設定 / 画像を右クリックしてコピー"
+  },
+  "icons": {
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "copy-image-size@example.local",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  }
+}

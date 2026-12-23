@@ -1,4 +1,5 @@
 # 画像サイズをコピー (Copy Image Size)
+<img width="440" height="464" alt="screenshot" src="https://github.com/user-attachments/assets/1c608c8d-8895-4300-a328-ef768e911814" />
 
 [日本語](#日本語) | [English](#english)
 
@@ -22,7 +23,7 @@ A browser extension that copies the original dimensions (width × height) of a r
 
 #### Firefox
 
-Firefox Add-ons (addons.mozilla.org) からインストールしてください。Firefox 140 以降に対応しています(デスクトップ版のみ)。
+[Firefox Add-ons](https://addons.mozilla.org/ja/firefox/addon/copy-image-size/ "Copy Image Size") からインストールしてください。Firefox 140 以降に対応しています（デスクトップ版のみ）。
 
 #### Chrome
 
